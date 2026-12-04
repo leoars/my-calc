@@ -8,8 +8,8 @@ Ein einfacher Rechner für macOS. Rechne im Standard-, im wissenschaftlichen ode
 
 ## Download für macOS
 
-- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-arm64.pkg)**
-- **[Für Intel herunterladen](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-x86_64.pkg)**
+- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-arm64.pkg)**
+- **[Für Intel herunterladen](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-x86_64.pkg)**
 
 Erfordert macOS 12 oder neuer. [Zur neuesten Version](https://github.com/leoars/my-calc/releases/latest)
 

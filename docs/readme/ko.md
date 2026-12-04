@@ -8,8 +8,8 @@ macOS용 간단한 계산기입니다. 표준, 공학용, 프로그래머 모드
 
 ## macOS용 다운로드
 
-- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-arm64.pkg)**
-- **[Intel용 다운로드](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-x86_64.pkg)**
+- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-arm64.pkg)**
+- **[Intel용 다운로드](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-x86_64.pkg)**
 
 macOS 12 이상이 필요합니다. [최신 릴리스 보기](https://github.com/leoars/my-calc/releases/latest)
 

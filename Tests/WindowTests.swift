@@ -138,8 +138,20 @@ func runWindowTests() {
     // Keep on top.
     controller.keepOnTopButton.onPress?()
     check(controller.isKeptOnTop && controller.keepOnTopButton.isChecked, "Keep on Top keeps the window above the others")
+    do {
+        let reopened = MainWindowController()
+        defer { reopened.window.close() }
+        check(AppSettings.defaults.object(forKey: AppSettings.keepOnTopKey) as? Bool == true
+              && reopened.isKeptOnTop && reopened.keepOnTopButton.isChecked, "Keep on Top is remembered when the window opens again")
+    }
     controller.toggleKeepOnTop(nil)
     check(!controller.isKeptOnTop && !controller.keepOnTopButton.isChecked, "and lets it go")
+    do {
+        let reopened = MainWindowController()
+        defer { reopened.window.close() }
+        check(AppSettings.defaults.object(forKey: AppSettings.keepOnTopKey) as? Bool == false
+              && !reopened.isKeptOnTop && !reopened.keepOnTopButton.isChecked, "and so is turning it off")
+    }
 
     // Scientific.
     controller.setMode(.scientific)

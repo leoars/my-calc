@@ -9,6 +9,7 @@ enum AppSettings {
     static let historyKey = "ShowHistory"
     static let angleUnitKey = "AngleUnit"
     static let windowOriginKey = "WindowTopLeft"
+    static let keepOnTopKey = "KeepOnTop"
 
     static func bool(_ key: String, default value: Bool) -> Bool {
         defaults.object(forKey: key) == nil ? value : defaults.bool(forKey: key)

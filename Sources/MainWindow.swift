@@ -151,6 +151,7 @@ final class MainWindowController: NSObject, NSWindowDelegate, NSMenuItemValidati
             self.refresh()
         }
 
+        if AppSettings.bool(AppSettings.keepOnTopKey, default: false) { window.level = .floating }
         rebuild()
         if let saved = defaults.string(forKey: AppSettings.windowOriginKey) {
             window.setFrameTopLeftPoint(NSPointFromString(saved))
@@ -565,6 +566,7 @@ final class MainWindowController: NSObject, NSWindowDelegate, NSMenuItemValidati
 
     @objc func toggleKeepOnTop(_ sender: Any?) {
         window.level = isKeptOnTop ? .normal : .floating
+        AppSettings.defaults.set(isKeptOnTop, forKey: AppSettings.keepOnTopKey)
         refresh()
     }
 

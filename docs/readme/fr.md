@@ -8,8 +8,8 @@ Une calculatrice simple pour macOS. Faites vos calculs en mode standard, scienti
 
 ## Télécharger pour macOS
 
-- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-arm64.pkg)**
-- **[Télécharger pour Intel](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-x86_64.pkg)**
+- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-arm64.pkg)**
+- **[Télécharger pour Intel](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-x86_64.pkg)**
 
 Nécessite macOS 12 ou une version ultérieure. [Voir la dernière version](https://github.com/leoars/my-calc/releases/latest)
 

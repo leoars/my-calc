@@ -8,8 +8,8 @@ A simple calculator for macOS. Do the math in Standard, Scientific or Programmer
 
 ## Download for macOS
 
-- **[Download for Apple Silicon (M-series)](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-arm64.pkg)**
-- **[Download for Intel](https://github.com/leoars/my-calc/releases/download/1.0/My-Calc-1.0-x86_64.pkg)**
+- **[Download for Apple Silicon (M-series)](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-arm64.pkg)**
+- **[Download for Intel](https://github.com/leoars/my-calc/releases/download/1.0.1/My-Calc-1.0.1-x86_64.pkg)**
 
 Requires macOS 12 or later. [View the latest release](https://github.com/leoars/my-calc/releases/latest)
 
